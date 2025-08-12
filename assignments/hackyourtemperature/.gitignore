@@ -1,0 +1,15 @@
+# Node modules folde
+node_modules/
+#Api key
+sources/keys.js
+# Jest coverage reports
+coverage/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs
+*.log
+npm-debug.log*
